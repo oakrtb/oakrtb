@@ -1,4 +1,4 @@
 jsonschema>=4.26.0
 referencing>=0.37.0
-PyYAML>=6.0.3
+PyYAML>=6.0.4
 # Requires Python >=3.10 (CI uses 3.12).
